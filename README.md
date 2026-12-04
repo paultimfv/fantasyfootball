@@ -36,7 +36,7 @@ TDs are the noisiest stat in football, while targets and carries repeat week to 
 
 The recap shows each matchup, the best starter on each team, points left on the bench
 (the best lineup in hindsight minus what was actually started), and whether a loser
-would have won with their best lineup. That's most of what a group chat argues about on Monday.
+would have won with their best lineup.
 
 ## Web page
 
